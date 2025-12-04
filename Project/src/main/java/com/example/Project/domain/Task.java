@@ -25,7 +25,6 @@ public class Task {
         this.id = id;
         this.title = title;
         this.description = description;
-        this.category = category;
         this.priority = priority;
         this.dueDate = dueDate;
         this.completed = completed;
